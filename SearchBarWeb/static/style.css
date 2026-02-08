@@ -1,0 +1,9 @@
+body {
+    font-family: Arial;
+    padding: 40px;
+}
+
+input {
+    padding: 8px;
+    width: 250px;
+}

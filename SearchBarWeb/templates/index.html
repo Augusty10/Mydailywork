@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shoe Search</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Shoe Search</h2>
+    <form method="post">
+        <input type="text" name="keyword" placeholder="Search shoes..." required>
+        <button>Search</button>
+    </form>
+
+    <ul>
+        {% for shoe in results %}
+            <li>{{ shoe.name }} | {{ shoe.brand }} | {{ shoe.color }} | Size {{ shoe.size }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
